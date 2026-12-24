@@ -1,0 +1,56 @@
+[
+  {
+    "id":"vaccine","title":"初免看周龄","audience":"幼犬与幼猫","summary":"第一次接种前，带上已有的免疫记录。","asOf":"2026-12-01",
+    "steps":[
+      "先算周龄。告诉兽医宠物的出生日期或估计年龄，再把已有的接种日期、疫苗名称和批号拍下来。",
+      "常说的“三针”只是部分幼宠会遇到的安排。母源抗体可能影响早期免疫效果，幼犬和幼猫的基础核心疫苗通常需要分次接种。WSAVA 建议幼年初免系列的最后一剂在满 16 周龄或以后，具体针数取决于起始周龄、间隔、风险和所用产品。",
+      "离开医院前，让兽医在接种本写清下一次的日期和疫苗名称，再存入爱宠记。狂犬病疫苗单独核对，按产品说明、兽医安排及所在地要求接种。"
+    ],
+    "sourceTitle":"世界小动物兽医协会 · 2024 年犬猫疫苗接种指南（中文）","sourceURL":"https://wsava.org/wp-content/uploads/2024/05/Chinese-Ver-2024-Vaccination-Guideline-for-Dogs-Cats.pdf"
+  },
+  {
+    "id":"feeding","title":"一餐吃了多少","audience":"犬猫通用","summary":"把投进碗里的量和剩下的量分开记。","asOf":"2026-12-01",
+    "steps":[
+      "空碗放上厨房秤，归零，再称这顿实际投放的干粮。包装和喂食器如果只写“份”，先按份记，有可靠称量后再换算成克。",
+      "只有一只宠物进食、碗中原先没有粮、途中没有添粮或洒出时，可以用投放量减去剩粮，作为进食量估计。",
+      "两只宠物共用一碗，先保存设备出粮记录。能确认归属后再记到对应宠物；零食或其他人添的粮也单独记。"
+    ],
+    "sourceTitle":"美国动物医院协会 · 犬猫营养与体重管理指南，表 6","sourceURL":"https://www.aaha.org/wp-content/uploads/globalassets/02-guidelines/2021-nutrition-and-weight-management/resourcepdfs/nutritiongl_table6.pdf"
+  },
+  {
+    "id":"weight","title":"把体重记成一条线","audience":"犬猫通用","summary":"让每次称量的条件接近，回看起来更有意义。","asOf":"2026-12-01",
+    "steps":[
+      "用同一台秤，放在平稳的地面，尽量在相近的时段称量。使用猫包时，先扣除空包及垫子的重量。",
+      "把日期、体重和单位一起记下。刚吃完饭、换了秤或宠物一直在动，可以在备注里标出来。",
+      "把一段时间的变化和饮食、精神状态一起看。体重持续出现意外变化时，把记录带给兽医评估。"
+    ],
+    "sourceTitle":"美国动物医院协会 · 犬猫营养与体重管理指南","sourceURL":"https://www.aaha.org/globalassets/02-guidelines/2021-nutrition-and-weight-management/resourcepdfs/new-2021-aaha-nutrition-and-weight-management-guidelines-with-ref.pdf"
+  },
+  {
+    "id":"meds","title":"这次药喂过了吗","audience":"犬猫通用","summary":"提醒响了是待办，确认喂完才留下给药记录。","asOf":"2026-12-01",
+    "steps":[
+      "拿到处方，逐项核对宠物、药名、剂量、单位、时刻和疗程。家里有多只宠物时，在药袋上标清名字。",
+      "实际给完这一剂，再记时间。交给家人照看时，一起查看最近一次给药记录和下一剂安排。",
+      "漏喂、吐药或记不清是否喂过时，先保留“待确认”，联系开药兽医说明药名和时间，按其指示处理，避免自行加量或补喂。"
+    ],
+    "sourceTitle":"美国食品药品监督管理局 · 给宠物用药前可向兽医确认的问题","sourceURL":"https://www.fda.gov/animal-veterinary/animal-health-literacy/medications-your-pet-questions-your-vet"
+  },
+  {
+    "id":"carrier","title":"让猫先熟悉猫包","audience":"养猫家庭","summary":"平时就把包打开，让它成为猫熟悉的地方。","asOf":"2026-12-01",
+    "steps":[
+      "把猫包放在猫常待的安静角落，门固定敞开，里面铺上带有熟悉气味的小毯子。",
+      "让猫自己探索。可以用它喜欢的玩具或少量零食鼓励靠近，先从能放松地待一会儿开始。",
+      "出门前检查拉链、门扣和提手。途中让猫包保持稳固，到陌生环境后先观察猫的状态。"
+    ],
+    "sourceTitle":"猫科兽医协会 · 带猫看诊与猫包适应","sourceURL":"https://catfriendly.com/be-a-cat-friendly-caregiver/getting-cat-veterinarian/"
+  },
+  {
+    "id":"visit","title":"看诊前收好这三样","audience":"犬猫通用","summary":"记录带得齐，主人能把经过讲得更清楚。","asOf":"2026-12-01",
+    "steps":[
+      "带上接种本和既往就诊资料。若是转诊，再带最近的检查报告，按时间顺序排好。",
+      "列出正在使用的药物及营养补充品，写明剂量、频次和最后一次给药时间，或带上包装。",
+      "写下异常从哪天开始、多久出现一次，以及食欲和排泄的变化。手边已有的照片或短视频也可带去，紧急情况优先联系医院。"
+    ],
+    "sourceTitle":"加州大学戴维斯分校兽医学院 · 小动物内科就诊准备","sourceURL":"https://www.vetmed.ucdavis.edu/es/node/3511"
+  }
+]

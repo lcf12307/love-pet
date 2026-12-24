@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSCameraUsageDescription</key><string>为你选择的宠物拍摄成长日记照片。</string>
+<key>NSFaceIDUsageDescription</key><string>解锁本机的宠物档案和给药记录。</string>
+<key>NSLocalNetworkUsageDescription</key><string>连接你选择的家庭 Home Assistant，同步喂食器记录。</string>
+<key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
+<key>UIBackgroundModes</key><array><string>fetch</string></array>
+<key>BGTaskSchedulerPermittedIdentifiers</key><array><string>app.lovepet.care.refresh</string></array>
+</dict></plist>

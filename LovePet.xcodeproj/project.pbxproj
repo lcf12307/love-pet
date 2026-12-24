@@ -1,0 +1,82 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 77;
+    objects = {
+        BC0000000000000000000001 = {isa = PBXFileSystemSynchronizedRootGroup; path = LovePetTests; sourceTree = "<group>";};
+        BC0000000000000000000002 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = LovePetTests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+        BC0000000000000000000003 = {isa = PBXNativeTarget; buildConfigurationList = BC0000000000000000000007; buildPhases = (BC0000000000000000000004); buildRules = (); dependencies = (BC0000000000000000000005); fileSystemSynchronizedGroups = (BC0000000000000000000001); name = LovePetTests; productName = LovePetTests; productReference = BC0000000000000000000002; productType = "com.apple.product-type.bundle.unit-test";};
+        BC0000000000000000000004 = {isa = PBXSourcesBuildPhase; files = (); buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0;};
+        BC0000000000000000000005 = {isa = PBXTargetDependency; target = A10000000000000000000005; targetProxy = BC0000000000000000000006;};
+        BC0000000000000000000006 = {isa = PBXContainerItemProxy; containerPortal = A10000000000000000000001; proxyType = 1; remoteGlobalIDString = A10000000000000000000005; remoteInfo = LovePet;};
+        BC0000000000000000000007 = {isa = XCConfigurationList; buildConfigurations = (BC0000000000000000000008,BC0000000000000000000009); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+        BC0000000000000000000008 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {GENERATE_INFOPLIST_FILE = YES; CODE_SIGN_STYLE = Automatic; PRODUCT_BUNDLE_IDENTIFIER = app.lovepet.LovePetTests; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = 1; BUNDLE_LOADER = "$(TEST_HOST)"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LovePet.app/LovePet";};};
+        BC0000000000000000000009 = {isa = XCBuildConfiguration; name = Release; buildSettings = {GENERATE_INFOPLIST_FILE = YES; CODE_SIGN_STYLE = Automatic; PRODUCT_BUNDLE_IDENTIFIER = app.lovepet.LovePetTests; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = 1; BUNDLE_LOADER = "$(TEST_HOST)"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LovePet.app/LovePet";};};
+        BC0000000000000000000015 = {isa = PBXFileSystemSynchronizedRootGroup; path = LovePetUITests; sourceTree = "<group>";};
+        BC0000000000000000000016 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = LovePetUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+        BC0000000000000000000017 = {isa = PBXNativeTarget; buildConfigurationList = BC000000000000000000001B; buildPhases = (BC0000000000000000000018); buildRules = (); dependencies = (BC0000000000000000000019); fileSystemSynchronizedGroups = (BC0000000000000000000015); name = LovePetUITests; productName = LovePetUITests; productReference = BC0000000000000000000016; productType = "com.apple.product-type.bundle.ui-testing";};
+        BC0000000000000000000018 = {isa = PBXSourcesBuildPhase; files = (); buildActionMask = 2147483647; runOnlyForDeploymentPostprocessing = 0;};
+        BC0000000000000000000019 = {isa = PBXTargetDependency; target = A10000000000000000000005; targetProxy = BC000000000000000000001A;};
+        BC000000000000000000001A = {isa = PBXContainerItemProxy; containerPortal = A10000000000000000000001; proxyType = 1; remoteGlobalIDString = A10000000000000000000005; remoteInfo = LovePet;};
+        BC000000000000000000001B = {isa = XCConfigurationList; buildConfigurations = (BC000000000000000000001C,BC000000000000000000001D); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+        BC000000000000000000001C = {isa = XCBuildConfiguration; name = Debug; buildSettings = {GENERATE_INFOPLIST_FILE = YES; CODE_SIGN_STYLE = Automatic; PRODUCT_BUNDLE_IDENTIFIER = app.lovepet.LovePetUITests; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = 1; TEST_TARGET_NAME = LovePet;};};
+        BC000000000000000000001D = {isa = XCBuildConfiguration; name = Release; buildSettings = {GENERATE_INFOPLIST_FILE = YES; CODE_SIGN_STYLE = Automatic; PRODUCT_BUNDLE_IDENTIFIER = app.lovepet.LovePetUITests; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = 1; TEST_TARGET_NAME = LovePet;};};
+        A10000000000000000000001 /* Project */ = {
+            isa = PBXProject;
+            buildConfigurationList = A10000000000000000000002;
+            preferredProjectObjectVersion = 77;
+            developmentRegion = "zh-Hans";
+            knownRegions = ("zh-Hans", Base);
+            mainGroup = A10000000000000000000003;
+            productRefGroup = A10000000000000000000004;
+            projectDirPath = "";
+            projectRoot = "";
+            packageReferences = (A10000000000000000000011 /* CareGuides */);
+            targets = (A10000000000000000000005 /* LovePet */, BC0000000000000000000003, BC0000000000000000000017);
+        };
+        A10000000000000000000002 = { isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000A, A1000000000000000000000B); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        A10000000000000000000003 = { isa = PBXGroup; children = (BC0000000000000000000001, BC0000000000000000000015, A10000000000000000000006, A10000000000000000000004); sourceTree = "<group>"; };
+        A10000000000000000000004 = { isa = PBXGroup; children = (BC0000000000000000000002, BC0000000000000000000016, A10000000000000000000007); name = Products; sourceTree = "<group>"; };
+        A10000000000000000000005 /* LovePet */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A10000000000000000000008;
+            buildPhases = (A10000000000000000000009, A10000000000000000000010, A10000000000000000000013);
+            fileSystemSynchronizedGroups = (A10000000000000000000006);
+            buildRules = ();
+            dependencies = ();
+            name = LovePet;
+            packageProductDependencies = (A10000000000000000000012);
+            productName = LovePet;
+            productReference = A10000000000000000000007;
+            productType = "com.apple.product-type.application";
+        };
+        A10000000000000000000006 /* LovePet */ = { isa = PBXFileSystemSynchronizedRootGroup; path = LovePet; sourceTree = "<group>"; };
+        A10000000000000000000007 /* LovePet.app */ = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LovePet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        A10000000000000000000008 = { isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000C, A1000000000000000000000D); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        A10000000000000000000009 /* Sources */ = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        A1000000000000000000000A /* Debug */ = { isa = XCBuildConfiguration; name = Debug; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; ENABLE_TESTABILITY = YES; ONLY_ACTIVE_ARCH = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; }; };
+        A1000000000000000000000B /* Release */ = { isa = XCBuildConfiguration; name = Release; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; SWIFT_COMPILATION_MODE = wholemodule; }; };
+        A1000000000000000000000C /* Debug */ = { isa = XCBuildConfiguration; name = Debug; buildSettings = {
+            ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 3; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Config/Info.plist;
+            INFOPLIST_KEY_CFBundleDisplayName = "爱宠记"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+            INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+            MARKETING_VERSION = 0.3; PRODUCT_BUNDLE_IDENTIFIER = app.lovepet.care; PRODUCT_NAME = "$(TARGET_NAME)";
+            SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY = 1;
+        }; };
+        A1000000000000000000000D /* Release */ = { isa = XCBuildConfiguration; name = Release; buildSettings = {
+            ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 3; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Config/Info.plist;
+            INFOPLIST_KEY_CFBundleDisplayName = "爱宠记"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+            INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+            MARKETING_VERSION = 0.3; PRODUCT_BUNDLE_IDENTIFIER = app.lovepet.care; PRODUCT_NAME = "$(TARGET_NAME)";
+            SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY = 1;
+        }; };
+        A1000000000000000000000E = { isa = PBXBuildFile; fileRef = A10000000000000000000006; };
+        A1000000000000000000000F = { isa = PBXBuildFile; productRef = A10000000000000000000012; };
+        A10000000000000000000013 /* Resources */ = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        A10000000000000000000010 /* Frameworks */ = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A1000000000000000000000F); runOnlyForDeploymentPostprocessing = 0; };
+        A10000000000000000000011 /* CareGuides */ = { isa = XCLocalSwiftPackageReference; relativePath = Packages/CareGuides; };
+        A10000000000000000000012 /* CareGuides */ = { isa = XCSwiftPackageProductDependency; package = A10000000000000000000011; productName = CareGuides; };
+    };
+    rootObject = A10000000000000000000001;
+}
